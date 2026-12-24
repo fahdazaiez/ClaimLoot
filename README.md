@@ -26,8 +26,8 @@ On first opening, tick your stores and click Save and show games.
 Click Claim on an offer and finish the steps on the store page.
 Use the gear icon to change your settings, or the arrow icon to refresh.
 
-🛠️ Built with
-HTML, CSS and JavaScript (Chrome Manifest V3), with no frameworks and no build step.
+🛠️ Built 
+with HTML, CSS and JavaScript (Chrome Manifest V3), with no frameworks and no build step.
 
 🔒 Privacy
 ClaimLoot has no account and no tracking. Your settings and claimed list stay in your browser. It requests offer data from GamerPower and Epic Games, and loads game images from the web.
