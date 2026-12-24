@@ -39,4 +39,4 @@ Always check the price on the store page before confirming.
 
 Offer data provided by GamerPower.com.
 
-ClaimLoot is not affiliated with Valve, Epic Games, GOG or Alienware.
+ClaimLoot is not affiliated with Valve, Epic Games, GOG or Alienware.  
