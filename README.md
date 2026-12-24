@@ -13,22 +13,23 @@ Epic phone games	Optional, enabled from Settings
 Claim button	Opens the offer page and marks it as claimed
 Claimed tracking	Mark, unmark or hide claimed offers
 New offer alerts	Red dot on the icon and a notification, checked every 3 hours
+
 📦 Installation
 Click Code, then Download ZIP, and unzip the file.
 Open chrome://extensions in Chrome.
 Turn on Developer mode.
 Click Load unpacked and select the folder containing manifest.json.
 Pin ClaimLoot from the puzzle icon in the toolbar.
+
 🚀 How to use
 On first opening, tick your stores and click Save and show games.
 Click Claim on an offer and finish the steps on the store page.
 Use the gear icon to change your settings, or the arrow icon to refresh.
-🛠️ Built with
 
+🛠️ Built with
 HTML, CSS and JavaScript (Chrome Manifest V3), with no frameworks and no build step.
 
 🔒 Privacy
-
 ClaimLoot has no account and no tracking. Your settings and claimed list stay in your browser. It requests offer data from GamerPower and Epic Games, and loads game images from the web.
 
 ⚠️ Limitations
