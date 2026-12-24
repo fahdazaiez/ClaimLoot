@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "ClaimLoot: Free Games and DLC",
+  "version": "1.2.0",
+  "description": "Limited time free games and DLC on Steam, Epic and GOG.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://www.gamerpower.com/*",
+    "https://store-site-backend-static.ak.epicgames.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}

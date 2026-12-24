@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ClaimLoot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icon128.png" alt="">
+    <h1>ClaimLoot</h1>
+    <button id="refresh" class="icon" type="button" aria-label="Refresh" title="Refresh">
+      <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v5h-5"/></svg>
+    </button>
+    <button id="gear" class="icon" type="button" aria-label="Settings" title="Settings">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+    </button>
+  </header>
+  <div id="bar"></div>
+
+  <section id="settings" hidden>
+    <h2>Your default filters</h2>
+    <p class="hint">Applied each time you open ClaimLoot.</p>
+    <fieldset>
+      <legend>Stores to show</legend>
+      <label>Steam <input type="checkbox" name="store" value="Steam" checked></label>
+      <label>Epic Games Store <input type="checkbox" name="store" value="Epic Games Store" checked></label>
+      <label class="sub">Include Epic phone games <input id="mobile" type="checkbox"></label>
+      <label>GOG <input type="checkbox" name="store" value="GOG" checked></label>
+      <label>Alienware <input type="checkbox" name="store" value="Alienware" checked></label>
+    </fieldset>
+    <label>Type
+      <select id="defType">
+        <option value="">Games and DLC</option><option value="Game">Games</option><option value="DLC">DLC</option>
+      </select>
+    </label>
+    <label>Hide claimed <input id="defHide" type="checkbox"></label>
+    <button id="save" type="button">Save and show games</button>
+    <p class="hint">Offers from <a href="https://www.gamerpower.com" target="_blank" rel="noopener">GamerPower.com</a></p>
+  </section>
+
+  <main id="home">
+    <nav aria-label="Filters">
+      <select id="store" aria-label="Store"></select>
+      <select id="type" aria-label="Type"></select>
+      <label><input id="hide" type="checkbox"> Hide claimed</label>
+    </nav>
+    <p id="status" role="status">Loading offers…</p>
+    <ul id="list"></ul>
+  </main>
+
+  <footer><a id="github" target="_blank" rel="noopener">GitHub</a> <a id="donate" target="_blank" rel="noopener">Donate me</a></footer>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
