@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "ClaimLoot: Free Games and DLC",
-  "version": "1.2.0",
+  "name": "ClaimLoot",
+  "version": "0.1",
   "description": "Limited time free games and DLC on Steam, Epic and GOG.",
   "action": {
     "default_popup": "popup.html",

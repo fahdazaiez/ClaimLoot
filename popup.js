@@ -1,5 +1,5 @@
 // Paste your repository link between the quotes after uploading to GitHub
-const GITHUB_URL = "";
+const GITHUB_URL = "https://github.com/fahdazaiez/ClaimLoot";
 const DONATE_URL = "";
 const EPIC_API = "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US";
 let prefs = null;
