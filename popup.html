@@ -37,6 +37,11 @@
     </label>
     <label>Hide claimed <input id="defHide" type="checkbox"></label>
     <button id="save" type="button">Save and show games</button>
+    <div class="stats">
+      <strong id="totalClaimed">Total claimed: 0</strong>
+      <span id="totalSaved">$0.00 saved</span>
+      <button id="showHistory" type="button">View claimed list</button>
+    </div>
     <p class="hint">Offers from <a href="https://www.gamerpower.com" target="_blank" rel="noopener">GamerPower.com</a></p>
   </section>
 
@@ -57,7 +62,13 @@
     <img src="donate.jpg" alt="RedotPay QR code for donations">
     <button id="donateClose" type="button">Close</button>
   </dialog>
+  <dialog id="historyBox" aria-label="Claimed games">
+    <p>Claimed games and DLC</p>
+    <ul id="historyList"></ul>
+    <button id="historyClose" type="button">Close</button>
+  </dialog>
   <script src="popup.js"></script>
+  <script src="history.js"></script>
   <script src="donate.js"></script>
   <script src="update.js"></script>
 </body>
