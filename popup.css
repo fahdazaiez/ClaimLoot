@@ -52,3 +52,4 @@ footer a { margin: 0 8px; }
 .claim:hover { filter: brightness(1.1); }
 .done { opacity: 1; }
 .done .cover, .done h3, .done .desc { opacity: .45; }
+#update { font-size: 11px; font-weight: 700; text-decoration: none; border: 1px solid var(--accent); border-radius: 12px; padding: 3px 9px; }
